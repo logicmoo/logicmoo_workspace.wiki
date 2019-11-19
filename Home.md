@@ -1,6 +1,6 @@
-* Intro
+* [[Intro]]
 
-The LogicMOOProject implements a paraconsistent openworld defeasible modal temporal epistemological deontic logic.
+The [[LogicMOOProject]] implements a paraconsistent openworld defeasible modal temporal epistemological deontic logic.
 
 LogicMOOProject contains the following projects (nonexhaustive):
 
@@ -13,12 +13,12 @@ LogicMOOProject contains the following projects (nonexhaustive):
 - [[LogicMOOBase]]
 
 
-LogicMOOProject relies on the following external projects (nonexhaustive):
+[[LogicMOOProject]] may use the following external projects (nonexhaustive):
 
-- ShopThree.
-- TuProlog.
-- PopLog.
-- ScriptApplierModule (SAM).
+- [[ShopThree]].
+- [[TuProlog]].
+- [[PopLog]].
+- [[ScriptApplierModule]] (SAM).
 - PlanApplierModule (PAM).
 - CycBehaviorLanguage.
 
