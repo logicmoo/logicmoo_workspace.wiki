@@ -4,13 +4,13 @@ The LogicMOOProject implements a paraconsistent openworld defeasible modal tempo
 
 LogicMOOProject contains the following projects (nonexhaustive):
 
-- EToCProject
-- SxxMachine.
-- LispSync.
+- [[EToCProject]]
+- [[SxxMachine]].
+- [[LispSync]].
 
-LogicMOOProject contains the following SWIPL packs (nonexhaustive):
+[[LogicMOOProject]] contains the following SWIPL packs (nonexhaustive):
 
-- LogicMOOBase
+- [[LogicMOOBase]]
 
 
 LogicMOOProject relies on the following external projects (nonexhaustive):
