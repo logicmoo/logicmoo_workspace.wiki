@@ -1,5 +1,3 @@
-* [[Intro]]
-
 The [[LogicMOOProject]] implements a paraconsistent openworld defeasible modal temporal epistemological deontic logic.
 
 LogicMOOProject contains the following projects (nonexhaustive):
@@ -19,16 +17,16 @@ LogicMOOProject contains the following projects (nonexhaustive):
 - [[TuProlog]].
 - [[PopLog]].
 - [[ScriptApplierModule]] (SAM).
-- PlanApplierModule (PAM).
-- CycBehaviorLanguage.
+- [[PlanApplierModule]] (PAM).
+- [[CycBehaviorLanguage]].
 
 LogicMOOProject integrates these existing AI systems (nonexhaustive):
 
-- OpenCYC
-- ResearchCYC
-- ShrdluSystem
-- DaydreamerSystem
-- KnowledgeMachine
+- [[OpenCYC]]
+- [[ResearchCYC]]
+- [[ShrdluSystem]]
+- [[DaydreamerSystem]]
+- [[KnowledgeMachine]]
 
 ----
 
@@ -39,7 +37,7 @@ notable-chatlogs/incoming/#logicmoo-20190614.txt
 
 * Project Metadata:
 
-EmacsWikiMarkup.
+[[EmacsWikiMarkup]]
 
 
 * Potential Projects:
