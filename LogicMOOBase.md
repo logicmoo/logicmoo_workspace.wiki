@@ -1,3 +1,3 @@
-LogicMOOBase is everything that is not LogicMOOProject.
+[[LogicMOOBase]] is everything that is not [[LogicMOOProject]].
 
 | (#$isa #$LogicMOOBase #$PrologMUDProject)

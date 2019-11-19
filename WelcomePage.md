@@ -1,7 +1,0 @@
-- PrologMUDProjects.
-- DmilesDialogSystems.
-
-- PlanLogicProjects.
-
-
-- ListOfSymbolicAITechniques.
