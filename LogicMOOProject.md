@@ -20,17 +20,7 @@ logical formulations
     ● action mutation: a strategy for generating new possibilities when the system is stuck
 
 
-Schank’s conceptual dependency theory has laid dormant for want of various technological
-advancements for so long that most scientists of the field are unaware of its successes and
-potential. This project is unique in that the elements it seeks to combine are novel and our usage of
-these elements is quite different than anything previously attempted. Narrative Intelligence has
-proved itself a useful process but development has halted. Unfortunately the likelihood educational
-curriculums producing qualified candidates in the future is low. ​We believe our method may
-
-
-overcome current limits and show sufficient coverage for understanding which we will be able to
-build from as a basis for human computer interaction.
-Our method will create Artificial General Intelligence
+Schank’s conceptual dependency theory has laid dormant for want of various technological advancements for so long that most scientists of the field are unaware of its successes and potential. This project is unique in that the elements it seeks to combine are novel and our usage of these elements is quite different than anything previously attempted. Narrative Intelligence has proved itself a useful process but development has halted. Unfortunately the likelihood educational curriculums producing qualified candidates in the future is low. ​We believe our method may overcome current limits and show sufficient coverage for understanding which we will be able to build from as a basis for human computer interaction. Our method will create Artificial General Intelligence
 
 **Use of your funds** ​:
 
