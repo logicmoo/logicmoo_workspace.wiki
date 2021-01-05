@@ -1,4 +1,6 @@
 
+See our new Wiki at http://logicmoo.org/xwiki/
+
 We want to bring fresh life into the Artificial Intelligence field by combining several promising
 logical theories, and integrating a few experimental elements all our own. Our work is based on
 the Conceptual Dependency Theory of Roger Schank. We arrange these into the Event
